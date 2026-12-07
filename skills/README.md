@@ -50,13 +50,13 @@ Antigravity 固有のスキルは [`../gemini/skills/`](../gemini/skills/) に�
 - wshobson/agents `code-review-preshipment` の SHIP/SHIP WITH FIXES/DO NOT SHIP 方式は比較検討のうえ不採用（本文からの引用なし）。
 
 `risk-based-review`
-- 依頼手順（git SHA の取得コマンド含む）、返却フォーマット、Red Flags を移植して日本語化し、Red Flags には項目を追加。
+- 依頼手順（git SHA の取得方法を含む）と返却フォーマットを移植して日本語化。
 - 返却フォーマットの指摘を blocking / non-blocking に分ける。
 - 返却フォーマットから Strengths と Recommendations を外し、直し方の案は Issues の各項目に添えさせる。Assessment は、受け入れてよいかと、残っている blocking の番号に限る。
 - `code-reviewer.md` は持ち込まず、その規則（read-only など）を依頼手順に取り込み。
 - 要否の判定を 4 つのリスク分類に、レビュアーの選び方を `subagent-delegation` の役割に置き換え。
 - 用語、観点 A / B への分割、観点別の自己点検、再レビューの節を新設。
-- 上流の Example と Common Rationalizations は削除。
+- 上流の Example、Common Rationalizations、Red Flags は削除（Red Flags は本文の既定の言い換えだったため）。
 - レビュアーの選び方、依頼手順、観点別の自己点検、再レビュー、計画のレビュー、計画のうち手戻りが高くつく箇所の採点は `references/` に分割し、どの場面でどれを読むかを本文の一覧に集約。
 - 2026-10-16 に上流 `5bf4e78` の Declined to judge を依頼手順に追加。
 
