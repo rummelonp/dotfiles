@@ -6,7 +6,6 @@ description: Use after finishing changes to files and before reporting the work 
 # 仕上げ
 
 ファイルを変更する作業を完了と報告する前に、以下を順に行う。
-各手順の詳細は参照先の skill に従う。
 該当しない手順は飛ばす。
 
 ## 手順
@@ -14,7 +13,6 @@ description: Use after finishing changes to files and before reporting the work 
 1. **検証**: `completion-verification` skill で、変更が動くことを確かめる。
    要修正なら直してから次へ進む（壊れたものをレビューに出さない）。
 2. **独立レビュー**: `risk-based-review` skill のリスク分類（着手時の分類を実際の変更で見直したもの）に従い、必要なら独立レビューを依頼して指摘に対応する。
-   独立レビューが必要なのにサブエージェントを起動できない環境では、同 skill の観点別の自己点検に切り替える。
 3. **文章の見直し**: 今回の作業の diff に含まれるコメントと文章を見直す。
    - コメントは、ユーザー設定の指示（`~/.claude/CLAUDE.md`、`~/.codex/AGENTS.md`、`~/.gemini/config/GEMINI.md` に当たるもの）のコア原則にあるコメントの規範に照らす。
    - 日本語の文章（文書、コミットメッセージ、PR 本文、コード内のコメント）は、同じくコア原則の日本語の規範に照らす。
@@ -31,7 +29,6 @@ description: Use after finishing changes to files and before reporting the work 
        - 返し方：指摘ごとに 1 行で、箇所（ファイルと行番号。行番号は作業ツリーのファイル全体での行で、diff の行ではない）、当たる規範、直し方の案。
          メインは指摘ごとに採否を決めてファイルを直すだけなので、`risk-based-review` の返却フォーマット（Issues / 範囲外の論点と見なかった範囲 / Assessment）は使わせない。
          役割の定義（Claude Code の `reviewer` など）が返却フォーマットを定めていても、それに代えてこの形式で返すよう依頼文に明記する。
-     - 指摘のどれを直すかはメインが決める。
      - 文章の変更が誤字や言い換えだけなら、任せずに同 skill での点検を飛ばす（`risk-based-review` の「軽微」に当たる）。
        誤字や言い換えに当たるのは、誤字の訂正、活用や語形の訂正（「見れる」を「見られる」に）、表記の統一、同じ意味の言い換え。
        意味や論旨の変わる言い換え、常体と敬体の切り替えのような文体の変更、文や項目の追加・削除は当たらない。
@@ -49,7 +46,6 @@ description: Use after finishing changes to files and before reporting the work 
    書き換えてよければ、直す箇所を入れたコミットに対する fixup コミットにして 5 で畳む。
    書き換えなければ通常のコミットとして積む。
 5. **コミット整理**: 2 と同じ範囲（`risk-based-review` の開始時の HEAD から現在の HEAD まで）のコミットに、手直しのコミット、意味の切れ目と合わないコミット、メッセージが規範に合わないコミットがあれば、`tidy-commits` skill で整理する。
-   起点には `risk-based-review` の開始時の HEAD を渡す。
    書き換えてよいかは 4 と同じく決める。4 で確認して承認を得ていれば、確かめ直さない。
    書き換えない場合は、3 で見つけたコミットメッセージの問題を直さず、完了報告に書く 5 の理由の行に添える。
 
