@@ -20,8 +20,6 @@ brew "aws-elasticbeanstalk"
 brew "aws-vault"
 # Official Amazon AWS command-line interface
 brew "awscli"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Powerful, enterprise-ready, open source web server with automatic HTTPS
@@ -78,6 +76,8 @@ brew "ghq"
 brew "git"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Quickly rewrite git repository history
 brew "git-filter-repo"
 # Prevents you from committing sensitive information to a git repo
@@ -206,6 +206,8 @@ brew "watch"
 brew "wget"
 # Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
+# Find security issues in GitHub Actions setups
+brew "zizmor"
 # UNIX shell (command interpreter)
 brew "zsh"
 # Additional completion definitions for zsh
@@ -256,6 +258,7 @@ cask "dropbox"
 cask "emacs-app"
 # Cross-platform Text Expander written in Rust
 cask "espanso"
+# Japanese coding typeface combining Hack and GenJyuu Gothic
 cask "font-hackgen"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -267,6 +270,8 @@ cask "google-japanese-ime"
 cask "karabiner-elements"
 # Open-source keystroke visualiser
 cask "keycastr"
+# Free cross-platform office suite, fresh version
+cask "libreoffice"
 # Markdown editor with live preview and syntax highlighting
 cask "macdown-3000"
 # Intercept, modify, replay, save HTTP/S traffic
