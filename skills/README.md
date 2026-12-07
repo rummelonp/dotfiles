@@ -71,10 +71,10 @@ Antigravity 固有のスキルは [`../gemini/skills/`](../gemini/skills/) に�
 - 起動契約・台帳のエントリ・提示フォーマットの書式とバリアント探索は `references/` に分割。
 
 `learn`
-- Workflow、提示フォーマット、Red Flags を移植。
+- Workflow と提示フォーマットを移植。
 - 3 分岐（ast-grep rule/CLAUDE.md rule/新規 skill）のうち ast-grep rule を削除し、残りをこのユーザーの自動メモリ 4 分類にマッピングし直し。
 - 明示起動専用（`disable-model-invocation`）にし、書き込み前の確認を必須にする節を追加。
-- 上流の具体例と提示例は削除。
+- 上流の「いつ使うか」、具体例、提示例、Red Flags、関連 skill と、「よくある失敗」のうち本文の手順と重なる 3 項目は削除（提案ゼロで終えてよいことだけは Workflow に 1 文で残す）。
 
 ## 上流の更新を取り込む
 
