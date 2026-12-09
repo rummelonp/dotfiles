@@ -84,9 +84,11 @@ skill は次の 3 つに分ける。
 ## モデルが変わったとき
 
 古いモデル向けに足した指示が、新しいモデルでは要らない制約として残ることがある（防いでいた失敗が起きなくなっても、指示は守られ続ける）。
-Claude のモデルが新しく出たら、そのモデルのセッションを dotfiles で開いて `/doctor prompt-audit` を実行し、削除案を出させる（監査はセッションのモデルを基準にするため。Claude Code 2.1.308 で確認）。
-- 監査の範囲は skill より広く、プロジェクトの CLAUDE.md・AGENTS.md と `~/.claude/CLAUDE.md`、`.claude/` と `~/.claude/` の下の skills・agents などに及ぶ。dotfiles の外で `~/.claude/skills/` に置いた skill も含む。
-  settings.json などの設定ファイルは読まない。
+Claude のモデルが新しく出たら、そのモデルのセッションを dotfiles で開いて `/claude-api prompt-audit` を実行し、削除案を出させる（監査は、依頼でモデルを名指ししなければセッションのモデルを基準にするため。Claude Code 2.1.335 で確認）。
+- 依頼で見るパスを示さなければ、監査は作業ディレクトリ（dotfiles）だけを見る。`~/.claude/` の CLAUDE.md・agents・skills の多くは dotfiles への symlink なので、dotfiles を見ればそれらも見たことになる。
+  dotfiles の外の repo に置いた skill も見るなら、dotfiles のパスと、その repo の実体のパス（`~/.claude/skills/` の symlink ではなく clone した場所）を、両方とも依頼に書く。
+  パスを示すと範囲はそのパスだけになるので、dotfiles も書く。`~/.claude/skills/` を示しても symlink の先は読まれないので、実体のパスを書く。
+  監査は settings.json などの設定ファイルを読まない。
 - 削除案を採るかは 1 件ずつ、その指示が防いでいた失敗が新しいモデルでも起きるかで決める。
 - `skills/` の skill は Codex と Gemini も読むので、そちらでも要らないかを併せて見る。`claude/CLAUDE.md` の削除案は、`AGENTS.md` の規則に従って `codex/AGENTS.md` と `gemini/GEMINI.md` の対応箇所も見る。
 - 上流から入れた skill への案は採らない（上流との diff が取れなくなる）。
