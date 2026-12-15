@@ -1,7 +1,5 @@
-tap "cloudflare/cloudflare"
 tap "kayac/tap"
 tap "messense/macos-cross-toolchains"
-tap "oven-sh/bun"
 tap "reviewdog/tap"
 tap "sqldef/sqldef"
 # Run your GitHub Actions locally
@@ -22,10 +20,14 @@ brew "aws-vault"
 brew "awscli"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Incredibly fast JavaScript runtime, bundler, test runner, and package manager
+brew "bun"
 # Powerful, enterprise-ready, open source web server with automatic HTTPS
 brew "caddy"
 # Decentralized dependency manager for Cocoa
 brew "carthage"
+# CLI to facilitate terraforming your existing Cloudflare resources
+brew "cf-terraforming"
 # Official command-line tool for CircleCI
 brew "circleci"
 # Utility for connecting securely to your Cloud SQL instances
@@ -212,16 +214,12 @@ brew "zizmor"
 brew "zsh"
 # Additional completion definitions for zsh
 brew "zsh-completions"
-# Utility to export your existing Cloudflare resources as Terraform resources
-brew "cloudflare/cloudflare/cf-terraforming", trusted: true
 # ecspresso is a deployment tool for Amazon ECS
 brew "kayac/tap/ecspresso", trusted: true
 # aarch64-unknown-linux-gnu Toolchain
 brew "messense/macos-cross-toolchains/aarch64-unknown-linux-gnu", trusted: true
 # x86_64-unknown-linux-gnu Toolchain
 brew "messense/macos-cross-toolchains/x86_64-unknown-linux-gnu", trusted: true
-# Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
-brew "oven-sh/bun/bun", trusted: true
 # Automated code review tool integrated with any code analysis tools regardless of programming language.
 brew "reviewdog/tap/reviewdog", trusted: true
 # The easiest idempotent schema management by SQL.
