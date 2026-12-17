@@ -91,6 +91,8 @@ description: Use when deciding whether a change or a plan for one needs independ
   `<この skill のディレクトリ>/references/rework-cost.md`
 - 再レビューの上限が 1 回以上で、blocking の修正か、反論して直さなかった blocking か、レビュー後に自分で見つけて直した意味の変わる修正があるとき（計画のレビューを除く）：
   `<この skill のディレクトリ>/references/dispatch.md` と `<この skill のディレクトリ>/references/re-review.md`
+  non-blocking の指摘（`dispatch.md` の採点で下げてその場で直したものを含む）を数行で直したものは、ここでいう修正に数えない（blocking に当たらない指摘の小さな直しで、再レビューを増やさないため）。
+  これらは「依頼と受け入れの既定」の上限 0 回のときと同じく、直した行を確かめて受け入れる。数行を超える直しは、自分で見つけて直した意味の変わる修正と同じく扱う。
 - 観点別の自己点検に切り替えるとき：
   `<この skill のディレクトリ>/references/dispatch.md` と `<この skill のディレクトリ>/references/self-check.md`
 - レビュアーのモデル（価格の段）と、上位のモデルがないときに 2 本に分けるかを決めるとき：
