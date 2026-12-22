@@ -40,7 +40,9 @@ Antigravity 固有のスキルは [`../gemini/skills/`](../gemini/skills/) に�
 - なし。
 
 `design-postgres-tables`
-- なし。
+- 2026-12-22 に、PostgreSQL の公式ドキュメントと食い違う記述のうち 5 か所を訂正（複合インデックスの skip scan、パーティションの絞り込み、パーティションテーブルからの外部キー、部分ユニークインデックスへの `ON CONFLICT`、`now()` を既定値にした列の追加）。
+- 末尾に、変更した旨の表示（Apache-2.0 の 4(b)）を追加。ほかは無改変。
+- 上流を同期するときは、上流でも直っていれば訂正と表示を外す。
 
 `completion-verification`
 - Iron Law、ゲート手順、Red Flags の構造を移植して日本語化。言い訳とその却下の表は、Red Flags に統合。
