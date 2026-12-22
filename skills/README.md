@@ -29,7 +29,7 @@ Antigravity 固有のスキルは [`../gemini/skills/`](../gemini/skills/) に�
 | `risk-based-review` | [obra/superpowers](https://github.com/obra/superpowers) `skills/requesting-code-review` | MIT（[LICENSE](risk-based-review/LICENSE) 同梱） | 2026-09-14 |
 | `empirical-prompt-tuning` | [mizchi/skills](https://github.com/mizchi/skills) `empirical-prompt-tuning`（日本語の原本 `SKILL-ja.md`） | MIT 扱い（上流に個別 LICENSE はなく、上流の README に「明示ライセンスのないスキルは MIT 扱い」とある） | 2026-09-03 |
 | `design-postgres-tables` | [timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) `skills/design-postgres-tables` | Apache-2.0（[LICENSE](design-postgres-tables/LICENSE) と [NOTICE](design-postgres-tables/NOTICE) 同梱） | 2026-11-19（上流 `0da8f4e`） |
-| `learn`（`../claude/skills/`） | [mizchi/skills](https://github.com/mizchi/skills) `retrospective-codify`（2026-09-16 までは `meta/` 配下） | MIT 扱い（同上） | 2026-09-14 |
+| `learn`（`../claude/skills/`） | [mizchi/skills](https://github.com/mizchi/skills) `retrospective-codify`（2026-09-16 までは `meta/` 配下、2026-12-02 の `cae0c86` で上流から削除） | MIT 扱い（同上） | 2026-09-14 |
 
 ### 改変
 
@@ -75,9 +75,10 @@ Antigravity 固有のスキルは [`../gemini/skills/`](../gemini/skills/) に�
 
 `learn`
 - Workflow と提示フォーマットを移植。
-- 3 分岐（ast-grep rule/CLAUDE.md rule/新規 skill）のうち ast-grep rule を削除し、残りをこのユーザーの自動メモリ 4 分類にマッピングし直し。
+- 3 分岐（ast-grep rule/CLAUDE.md rule/新規 skill）のうち ast-grep rule を「仕組みの変更」に広げ、残りをこのユーザーの自動メモリ 4 分類にマッピングし直し。
 - 明示起動専用（`disable-model-invocation`）にし、書き込み前の確認を必須にする節を追加。
-- 上流の「いつ使うか」、具体例、提示例、Red Flags、関連 skill と、「よくある失敗」のうち本文の手順と重なる 3 項目は削除（提案ゼロで終えてよいことだけは Workflow に 1 文で残す）。
+- 上流の「いつ使うか」、具体例、提示例、Red Flags、関連 skill と、「よくある失敗」のうち本文の手順と重なる 4 項目は削除（提案ゼロで終えてよいことだけは Workflow に 1 文で残す）。
+- 2026-12-22 に、削除前の上流 `ed1561a` の強制階層から、仕組みで防げるかを先に確かめる判定、再発したら仕組みに移す規則、足した検査を実例で確かめる規則を取り込み。階層の 5 段の一覧とルールの対応表は持ち込まない。
 
 ## 上流の更新を取り込む
 
