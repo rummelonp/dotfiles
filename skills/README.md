@@ -59,6 +59,7 @@ Antigravity 固有のスキルは [`../gemini/skills/`](../gemini/skills/) に�
 - 上流の Example、Common Rationalizations、Red Flags は削除（Red Flags は本文の既定の言い換えだったため）。
 - レビュアーの選び方、依頼手順、観点別の自己点検、再レビュー、計画のレビュー、計画のうち手戻りが高くつく箇所の採点は `references/` に分割し、どの場面でどれを読むかを本文の一覧に集約。
 - 2026-10-16 に上流 `5bf4e78` の Declined to judge を依頼手順に追加。
+- 2026-12-22 に上流 `522986d` まで確認し、取り込む変更はなし（変わったのは、持ち込んでいない箇所と削除済みの Example だけ）。
 
 `empirical-prompt-tuning`
 - Claude / Codex / Gemini の各エージェントの起動ツールと取得可能メトリクス（Codex/Gemini では `tool_uses`/`duration_ms` が親に返らない等）の違いを吸収する「実行者の起動」節を新設して統合。
@@ -70,6 +71,7 @@ Antigravity 固有のスキルは [`../gemini/skills/`](../gemini/skills/) に�
 - 修正効果の見積もりの 3 通りの外れ方は 1 文に縮約。
 - 関連 skill を `learn` に付け替え。
 - 起動契約・台帳のエントリ・提示フォーマットの書式とバリアント探索は `references/` に分割。
+- 2026-12-22 に上流 `cae0c86` まで確認し、取り込む変更はなし（明示的な依頼での起動は反映済みで、Iteration 0 だけの依頼は静的審査モードで扱えるため）。
 
 `learn`
 - Workflow と提示フォーマットを移植。
